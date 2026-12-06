@@ -1,5 +1,7 @@
 # Ahmad Azmy – Personal Portfolio
 
+<div align="center"> <h1>Ahmad Azmy</h1> <h3>Full Stack Web Developer</h3> <p>A modern, responsive personal portfolio built with React and Tailwind CSS.</p> </div>
+
 ## 📸 Website Preview
 
 ### Homepage
