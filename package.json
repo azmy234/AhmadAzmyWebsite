@@ -1,9 +1,10 @@
 {
   "dependencies": {
+    "@google/genai": "^3.7.0",
     "bcrypt": "^6.0.0",
     "cors": "^2.8.6",
     "dotenv": "^17.4.2",
-    "express": "^5.2.1",
+    "express": "^5.3.0",
     "jsonwebtoken": "^9.0.3",
     "mongoose": "^9.10.1"
   },
@@ -21,7 +22,7 @@
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/azmy234/AhmadAzmyWebsite/issues"
   },

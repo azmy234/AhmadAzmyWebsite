@@ -7,6 +7,7 @@ import Hero from "../components/sections/Hero";
 import Projects from "../components/sections/Projects";
 import Skills from "../components/sections/Skills";
 import Contact from "../components/sections/Contact";
+import ChatWidget from "../components/ChatWidget";
 
 const HomePage = () => {
   return (
@@ -21,8 +22,8 @@ const HomePage = () => {
         <Experience />
         <Education />
         <Contact />
+        <ChatWidget endpoint="http://localhost:3000/api/chat" />
       </main>
-
       <Footer />
     </div>
   );
